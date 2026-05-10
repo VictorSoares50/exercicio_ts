@@ -1,8 +1,8 @@
-function calculo(primeiroNumero:number, segundoNumero:number) {
+function calculo(primeiroNumero:number, segundoNumero:number): number {
     return (primeiroNumero*segundoNumero)
 };
 
-function saudacao(nome: string) {
+function saudacao(nome: string): string {
     return `olá ${nome}, tudo bem?`
 }
 
